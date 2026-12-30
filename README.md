@@ -1,3 +1,6 @@
+This repository is archived. Newer New Orleans tax roll data (2020-2025) is at bhelx/nola-tax-assessment-data. It comes from the city's published tax rolls rather than the assessor's website, so it does not include everything here (for example sales history, building square footage, or years before 2020).
+
+
 # NOLA Tax Assessor Data
 
 This is a postgres database containing tax data on ~160,000 properties in New Orleans. I heard the assessor's office was unwilling
